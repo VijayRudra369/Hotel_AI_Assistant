@@ -1,0 +1,18 @@
+# Virtual Environment
+ai_env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# ChromaDB
+chroma_db/
+
+# VS Code Settings
+.vscode/
+
+# Environment Variables
+.env
+
+# Log Files
+*.log
